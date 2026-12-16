@@ -1,10 +1,11 @@
-# SkyTrails
-
 <div align="center">
 
-**A tablet-first birding companion for iPad and Android tablets, with iPhone and Android phone support.**
+<img src="assets/logo.png" alt="SkyTrails logo" width="120">
 
-[Website](#website) · [Features](#features) · [Project structure](#project-structure) · [Local development](#local-development) · [Support](#support)
+<h1>SkyTrails</h1>
+
+<p><strong>A tablet-first birding companion for iPad and iPhone.</strong></p>
+<p>Discover nearby birds, follow migration, build watchlists, and identify wildlife in the field.</p>
 
 </div>
 
