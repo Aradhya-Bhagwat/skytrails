@@ -7,6 +7,10 @@
 <p><strong>A tablet-first birding companion for iPad and iPhone.</strong></p>
 <p>Discover nearby birds, follow migration, build watchlists, and identify wildlife in the field.</p>
 
+<a href="https://skytrails-chi.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Visit-SkyTrails-00A884?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit SkyTrails">
+</a>
+
 </div>
 
 ## About
