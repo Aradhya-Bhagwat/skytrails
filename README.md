@@ -81,7 +81,7 @@ The current site does not require environment variables or server-side configura
 
 The iOS beta is available through TestFlight. Beta access requests can be sent to:
 
-**soumyadeep.guria@mitwpu.edu.in**
+**skytrails.dev@gmail.com**
 
 For support, account deletion requests, or bug reports, use the [Support page](support.html) or email the contact above.
 
@@ -90,7 +90,7 @@ For support, account deletion requests, or bug reports, use the [Support page](s
 - [Aradhya Bhagwat](mailto:aradhyabhagwat@mitwpu.edu.in) — iOS Developer
 - [Disha Jain](mailto:disha.jain@mitwpu.edu.in) — iOS Developer
 - [Tanmay Dani](mailto:tanmay.dani@mitwpu.edu.in) — iOS Developer
-- [Soumyadeep Guria](mailto:soumyadeep.guria@mitwpu.edu.in) — iOS Developer and Beta Support
+- Soumyadeep Guria — iOS Developer and Beta Support
 
 ## Privacy
 
