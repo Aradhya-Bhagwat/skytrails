@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="SkyTrails Privacy Policy. Learn how we handle your birding sightings, location information, and account details.">
+  <title>Privacy Policy — SkyTrails</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("skytrails-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="/#top" aria-label="SkyTrails home">
+        <img src="assets/logo.png" alt="" width="44" height="44">
+        <span>SkyTrails</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/#developers">Developers</a>
+        <a href="/#beta">TestFlight</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
+      </button>
+      <a class="button button-small testflight-link" href="/#beta">Try the beta</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="doc-container">
+      <h1>Privacy Policy</h1>
+      <p class="meta" style="color: var(--muted); font-size: 14px; margin-bottom: 30px;">Effective Date: March 4, 2026 · Last Updated: December 15, 2026</p>
+
+      <p>SkyTrails is a birding companion app designed primarily for iPadOS and Android tablets (in development), with most features also available on iOS (iPhone) and Android phones, built by students at MIT World Peace University, Pune. This Privacy Policy describes what data we collect, how it is processed and stored, which service providers we rely on, and how you can delete your account and data.</p>
+
+      <h2>1. Information We Collect &amp; Process</h2>
+      <ul>
+        <li><strong>Account Identity &amp; Profile Information:</strong> When you create an account or sign in with email and password, Google, or Apple, we process your email address, display name, optional gender selection, optional profile photograph, and a unique user ID managed by Supabase Auth. Google or Apple may share basic profile details with us when you choose that provider; Apple lets you hide your email address. Guest mode lets you browse offline without creating an account.</li>
+        <li><strong>Device &amp; Session Identifiers:</strong> To support multi-device session security and enforce active-device limits, SkyTrails records a vendor/app-scoped device identifier, platform (such as `ios` or `android`), app version, and session timestamps when signed in, as well as optional device context metadata attached to identification sessions.</li>
+        <li><strong>Location Data:</strong> With your permission ("While Using the App"), SkyTrails uses GPS coordinates to discover nearby birding hotspots, display regional migration predictions, and optionally tag your sightings, watchlist rules, and identification sessions.</li>
+        <li><strong>Bird Observations, Watchlists &amp; Photographs:</strong> Species entries, dates, notes, watchlist rules, location tags, and photographs you attach to your profile or sightings are stored locally in SwiftData and synced to your private Supabase database and private storage bucket when signed in.</li>
+        <li><strong>Guided Identification History:</strong> Field marks, bird shapes, weather notes, coordinates, and ranked species results from guided identifications are saved to your history and synced across your signed-in devices.</li>
+        <li><strong>Shared Watchlists:</strong> If you share a watchlist or accept a shared watchlist invitation, collaborators with access to that watchlist can view (and if granted edit/admin permission, update) entries and attached observation photos within that shared watchlist.</li>
+        <li><strong>No Advertising or Cross-App Tracking:</strong> SkyTrails does not display third-party ads, does not use advertising SDKs, and does not track you across other apps or websites.</li>
+      </ul>
+
+      <h2>2. Data Storage &amp; Security</h2>
+      <ul>
+        <li><strong>On-Device Storage:</strong> Watchlists, identification history, and offline sync queues are stored locally via Apple's <strong>SwiftData</strong> framework on iOS (and local app database storage on Android). Authentication tokens are stored securely in the <strong>iOS Keychain</strong> or <strong>Android Keystore</strong>.</li>
+        <li><strong>Cloud Sync &amp; Access Controls:</strong> When signed in, your records sync over TLS to a <strong>Supabase</strong> PostgreSQL database protected by Row Level Security (RLS), and your uploaded photographs are stored in a private Supabase Storage bucket restricted by per-user and shared-watchlist authorization policies.</li>
+      </ul>
+
+      <h2>3. Third-Party Infrastructure &amp; Services</h2>
+      <p>We do not sell or rent your personal information. SkyTrails uses the following third-party service providers strictly to operate core app and website features:</p>
+      <ul>
+        <li><strong>Supabase:</strong> Authentication (email/password, Google and Apple sign-in, and JWT sessions), PostgreSQL database hosting, private photo Storage, Realtime sync, and serverless Edge Functions.</li>
+        <li><strong>SMTP / Email Delivery Provider:</strong> Sends transactional 6-digit login and signup verification codes to your email address.</li>
+        <li><strong>eBird API:</strong> Provides regional bird occurrence and hotspot predictions using approximate geographic coordinates (without sending your email or personal account profile).</li>
+        <li><strong>GNews API:</strong> Provides curated birding and conservation news articles fetched server-side by a SkyTrails Edge Function without sending user data.</li>
+        <li><strong>Vercel:</strong> Hosts this SkyTrails website, Support page, and Privacy Policy page.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <p>Your account, watchlists, observations, identification history, and photos are retained only while your account remains active or until you remove them.</p>
+      <ul>
+        <li><strong>In-App Immediate Deletion:</strong> Open the <strong>Profile</strong> tab &rarr; <strong>Settings</strong> &rarr; <strong>Delete Account</strong>. This invokes our server-side deletion endpoint to permanently remove your Supabase Auth identity, profile, device sessions, watchlists, observations, identification history, and uploaded Storage photos, and clears all local app data and Keychain tokens.</li>
+        <li><strong>Watchlist &amp; History Controls:</strong> Inside Settings, you can also clear watchlist entries, delete custom watchlists, or delete identification history individually, and manage Location/Photo permissions in your device Settings.</li>
+        <li><strong>Email Deletion Request:</strong> If you cannot access the app, email <a href="mailto:soumyadeep.guria@mitwpu.edu.in" style="color: var(--cyan); text-decoration: underline;">soumyadeep.guria@mitwpu.edu.in</a> from your registered email address and we will verify ownership and purge your records within 5 business days.</li>
+      </ul>
+
+      <h2>5. Policy Updates &amp; Contact</h2>
+      <p>We may update this Privacy Policy as features evolve and will update the revision date above.</p>
+      <ul>
+        <li><strong>Lead Contact:</strong> Soumyadeep Guria</li>
+        <li><strong>Email:</strong> <a href="mailto:soumyadeep.guria@mitwpu.edu.in" style="color: var(--cyan); text-decoration: underline;">soumyadeep.guria@mitwpu.edu.in</a></li>
+        <li><strong>Institution:</strong> MIT World Peace University, Pune</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/#top">
+          <img src="assets/logo.png" alt="" width="40" height="40">
+          <span>SkyTrails</span>
+        </a>
+        <p>A native birding companion created at MIT World Peace University, Pune.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/#developers">Developers</a>
+        <a href="/#beta">TestFlight</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© 2026 SkyTrails</span>
+      <span>Made for the field, with care.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
