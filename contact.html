@@ -44,57 +44,69 @@
   </header>
 
   <main id="main">
-    <article class="doc-container">
-      <h1>Contact SkyTrails</h1>
-      <p class="doc-lede">Have a question about SkyTrails on iOS, iPadOS, or Android? Reach out for technical support, privacy requests, beta testing, or general feedback.</p>
+    <section class="doc-hero">
+      <div class="shell doc-hero-inner reveal">
+        <p class="eyebrow"><span></span> Get in Touch</p>
+        <h1>Contact <em>SkyTrails.</em></h1>
+        <p class="doc-lede">Questions about iOS, iPadOS, or Android? Reach out for support, privacy requests, beta access, or feedback.</p>
+      </div>
+    </section>
 
-      <div class="doc-grid">
-        <div class="doc-card">
-          <h3>General &amp; App Support</h3>
-          <p>Bug reports, sync help, and feature questions.</p>
-          <p><a class="doc-link" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Support">skytrails.dev@gmail.com</a></p>
+    <section class="doc-body">
+      <div class="shell doc-wrap">
+        <div class="doc-section reveal">
+          <div class="doc-grid">
+            <div class="doc-card">
+              <h3>Support Inbox</h3>
+              <p>Bug reports, sync help, and general questions.</p>
+              <p><a class="doc-link" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Support">skytrails.dev@gmail.com</a></p>
+            </div>
+            <div class="doc-card">
+              <h3>Privacy &amp; Data</h3>
+              <p>Data access or account deletion requests.</p>
+              <p><a class="doc-link" href="/delete-account">Account Deletion &rarr;</a></p>
+            </div>
+            <div class="doc-card">
+              <h3>Development Team</h3>
+              <p>Lead Contact: <strong>Soumyadeep Guria</strong><br>MIT World Peace University, Pune</p>
+            </div>
+          </div>
         </div>
-        <div class="doc-card">
-          <h3>Privacy &amp; Data Requests</h3>
-          <p>Data access, corrections, or account deletion inquiries.</p>
-          <p><a class="doc-link" href="/delete-account">Account Deletion &rarr;</a></p>
-        </div>
-        <div class="doc-card">
-          <h3>Team &amp; Institution</h3>
-          <p>Lead Contact: <strong>Soumyadeep Guria</strong><br>MIT World Peace University, Pune, India</p>
+
+        <div class="doc-section reveal">
+          <p class="section-kicker">01 / Message</p>
+          <h2>Send a note.</h2>
+          <p>Compose a pre-filled email to <a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a>.</p>
+
+          <form class="doc-form" id="contact-form">
+            <div class="doc-field">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic">
+                <option value="App Support / Bug Report">App Support / Bug Report</option>
+                <option value="Beta Access Request">Beta Access Request</option>
+                <option value="Privacy / Data Inquiry">Privacy / Data Inquiry</option>
+                <option value="Feature Feedback">Feature Feedback</option>
+              </select>
+            </div>
+            <div class="doc-field">
+              <label for="contact-platform">Platform</label>
+              <select id="contact-platform">
+                <option value="iOS / iPadOS">iOS / iPadOS</option>
+                <option value="Android">Android</option>
+                <option value="Website / General">Website / General</option>
+              </select>
+            </div>
+            <div class="doc-field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" required placeholder="Describe your question, feedback, or steps to reproduce an issue..."></textarea>
+            </div>
+            <div class="doc-actions">
+              <button class="button button-primary" type="submit">Open Email Draft &rarr;</button>
+            </div>
+          </form>
         </div>
       </div>
-
-      <h2>Send a Message</h2>
-      <p>Use the form below to compose a pre-filled email to our support inbox (<a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a>).</p>
-
-      <form class="doc-form" id="contact-form">
-        <div class="doc-field">
-          <label for="contact-topic">Topic</label>
-          <select id="contact-topic">
-            <option value="App Support / Bug Report">App Support / Bug Report</option>
-            <option value="Beta Access Request">Beta Access Request</option>
-            <option value="Privacy / Data Inquiry">Privacy / Data Inquiry</option>
-            <option value="Feature Feedback">Feature Feedback</option>
-          </select>
-        </div>
-        <div class="doc-field">
-          <label for="contact-platform">Platform</label>
-          <select id="contact-platform">
-            <option value="iOS / iPadOS">iOS / iPadOS</option>
-            <option value="Android">Android</option>
-            <option value="Website / General">Website / General</option>
-          </select>
-        </div>
-        <div class="doc-field">
-          <label for="contact-message">Message</label>
-          <textarea id="contact-message" required placeholder="Describe your question, feedback, or steps to reproduce an issue..."></textarea>
-        </div>
-        <div class="doc-actions" style="margin: 4px 0 0;">
-          <button class="button button-primary" type="submit">Open Email Draft &rarr;</button>
-        </div>
-      </form>
-    </article>
+    </section>
   </main>
 
   <footer class="site-footer">
