@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="How to permanently delete your SkyTrails account and associated cloud and local data on iOS, iPadOS, Android, or via the web.">
+  <title>Account &amp; Data Deletion — SkyTrails</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("skytrails-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="/#top" aria-label="SkyTrails home">
+        <img src="assets/logo.png" alt="" width="44" height="44">
+        <span>SkyTrails</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/support">Support</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
+      </button>
+      <a class="button button-small testflight-link" href="/#beta">Try the beta</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="doc-container">
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="doc-lede">SkyTrails gives you full control over your account and birding records. You can permanently delete your account immediately inside the iOS, iPadOS, or Android app, or submit a deletion request online below.</p>
+
+      <h2>Option 1: Delete Immediately Inside the App</h2>
+      <div class="doc-callout">
+        <ol>
+          <li>Open the <strong>SkyTrails</strong> app on your iPhone, iPad, or Android device.</li>
+          <li>Go to the <strong>Profile</strong> tab and tap <strong>Settings</strong>.</li>
+          <li>Scroll to the account actions section and tap <strong>Delete Account</strong>.</li>
+          <li>Confirm the deletion prompt. Your account and synced data are purged immediately.</li>
+        </ol>
+      </div>
+
+      <h2>Option 2: Request Deletion Online (Without the App)</h2>
+      <p>If you have uninstalled SkyTrails or cannot sign in, submit a deletion request from your registered email address. We will verify account ownership and permanently purge your records within <strong>5 business days</strong>.</p>
+
+      <form class="doc-form" id="deletion-form">
+        <div class="doc-field">
+          <label for="del-email">Registered Account Email</label>
+          <input id="del-email" type="email" required placeholder="you@example.com">
+        </div>
+        <div class="doc-field">
+          <label for="del-platform">Primary Platform</label>
+          <select id="del-platform">
+            <option value="iOS / iPadOS">iOS / iPadOS</option>
+            <option value="Android">Android</option>
+            <option value="Both iOS &amp; Android">Both iOS &amp; Android</option>
+          </select>
+        </div>
+        <div class="doc-field">
+          <label for="del-notes">Additional Notes (Optional)</label>
+          <textarea id="del-notes" placeholder="Optional: mention if you signed in with Apple Hide My Email or Google."></textarea>
+        </div>
+        <div class="doc-actions" style="margin: 4px 0 0;">
+          <button class="button button-primary" type="submit">Prepare Deletion Email &rarr;</button>
+          <a class="button" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Account%20Deletion%20Request">Email skytrails.dev@gmail.com</a>
+        </div>
+      </form>
+
+      <h2>What Data Is Deleted?</h2>
+      <p>When your account deletion is completed (either in-app or via email request), SkyTrails permanently deletes:</p>
+      <ul>
+        <li><strong>Authentication &amp; Profile:</strong> Your Supabase Auth user record, email address, display name, gender selection, and profile photo.</li>
+        <li><strong>Device Sessions:</strong> All active and historical device session records linked to your user ID.</li>
+        <li><strong>Watchlists &amp; Observations:</strong> Your personal watchlists, species sightings, notes, custom rules, and uploaded sighting photos.</li>
+        <li><strong>Identification History:</strong> All saved guided identification sessions and field mark logs.</li>
+        <li><strong>Local Device Data (In-App Deletion):</strong> Local SwiftData / SQLite records and Keychain / Keystore authentication tokens are cleared immediately on the device.</li>
+      </ul>
+
+      <h2>Partial Data Deletion (Without Deleting Your Account)</h2>
+      <p>If you want to keep your account but remove specific data, open <strong>Profile</strong> &rarr; <strong>Settings</strong> in the app to:</p>
+      <ul>
+        <li>Clear all personal watchlist items</li>
+        <li>Delete all custom watchlists</li>
+        <li>Delete your identification history</li>
+      </ul>
+
+      <p>For questions, see our <a class="doc-link" href="/privacy">Privacy Policy</a> or <a class="doc-link" href="/support">Support Center</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/#top">
+          <img src="assets/logo.png" alt="" width="40" height="40">
+          <span>SkyTrails</span>
+        </a>
+        <p>A birding companion for iOS, iPadOS, and Android, created at MIT World Peace University, Pune.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/delete-account">Account Deletion</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>&copy; 2026 SkyTrails</span>
+      <span>Made for the field, with care.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    const deletionForm = document.getElementById("deletion-form");
+    if (deletionForm) {
+      deletionForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const email = document.getElementById("del-email").value.trim();
+        const platform = document.getElementById("del-platform").value;
+        const notes = document.getElementById("del-notes").value.trim();
+        const subject = encodeURIComponent("SkyTrails Account Deletion Request");
+        const body = encodeURIComponent(
+          `Hello SkyTrails Team,\n\nPlease permanently delete my SkyTrails account and all associated data.\n\nRegistered Email: ${email}\nPlatform: ${platform}\nNotes: ${notes || "None"}\n`
+        );
+        window.location.href = `mailto:skytrails.dev@gmail.com?subject=${subject}&body=${body}`;
+      });
+    }
+  </script>
+</body>
+</html>
