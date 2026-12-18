@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="Contact the SkyTrails team for iOS and Android support, privacy inquiries, beta access, or feedback.">
+  <title>Contact — SkyTrails</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("skytrails-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="/#top" aria-label="SkyTrails home">
+        <img src="assets/logo.png" alt="" width="44" height="44">
+        <span>SkyTrails</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/support">Support</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
+      </button>
+      <a class="button button-small testflight-link" href="/#beta">Try the beta</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="doc-container">
+      <h1>Contact SkyTrails</h1>
+      <p class="doc-lede">Have a question about SkyTrails on iOS, iPadOS, or Android? Reach out for technical support, privacy requests, beta testing, or general feedback.</p>
+
+      <div class="doc-grid">
+        <div class="doc-card">
+          <h3>General &amp; App Support</h3>
+          <p>Bug reports, sync help, and feature questions.</p>
+          <p><a class="doc-link" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Support">skytrails.dev@gmail.com</a></p>
+        </div>
+        <div class="doc-card">
+          <h3>Privacy &amp; Data Requests</h3>
+          <p>Data access, corrections, or account deletion inquiries.</p>
+          <p><a class="doc-link" href="/delete-account">Account Deletion &rarr;</a></p>
+        </div>
+        <div class="doc-card">
+          <h3>Team &amp; Institution</h3>
+          <p>Lead Contact: <strong>Soumyadeep Guria</strong><br>MIT World Peace University, Pune, India</p>
+        </div>
+      </div>
+
+      <h2>Send a Message</h2>
+      <p>Use the form below to compose a pre-filled email to our support inbox (<a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a>).</p>
+
+      <form class="doc-form" id="contact-form">
+        <div class="doc-field">
+          <label for="contact-topic">Topic</label>
+          <select id="contact-topic">
+            <option value="App Support / Bug Report">App Support / Bug Report</option>
+            <option value="Beta Access Request">Beta Access Request</option>
+            <option value="Privacy / Data Inquiry">Privacy / Data Inquiry</option>
+            <option value="Feature Feedback">Feature Feedback</option>
+          </select>
+        </div>
+        <div class="doc-field">
+          <label for="contact-platform">Platform</label>
+          <select id="contact-platform">
+            <option value="iOS / iPadOS">iOS / iPadOS</option>
+            <option value="Android">Android</option>
+            <option value="Website / General">Website / General</option>
+          </select>
+        </div>
+        <div class="doc-field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" required placeholder="Describe your question, feedback, or steps to reproduce an issue..."></textarea>
+        </div>
+        <div class="doc-actions" style="margin: 4px 0 0;">
+          <button class="button button-primary" type="submit">Open Email Draft &rarr;</button>
+        </div>
+      </form>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/#top">
+          <img src="assets/logo.png" alt="" width="40" height="40">
+          <span>SkyTrails</span>
+        </a>
+        <p>A birding companion for iOS, iPadOS, and Android, created at MIT World Peace University, Pune.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/#top">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/delete-account">Account Deletion</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>&copy; 2026 SkyTrails</span>
+      <span>Made for the field, with care.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    const contactForm = document.getElementById("contact-form");
+    if (contactForm) {
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const topic = document.getElementById("contact-topic").value;
+        const platform = document.getElementById("contact-platform").value;
+        const message = document.getElementById("contact-message").value.trim();
+        const subject = encodeURIComponent(`SkyTrails: ${topic}`);
+        const body = encodeURIComponent(
+          `Topic: ${topic}\nPlatform: ${platform}\n\n${message}\n`
+        );
+        window.location.href = `mailto:skytrails.dev@gmail.com?subject=${subject}&body=${body}`;
+      });
+    }
+  </script>
+</body>
+</html>
