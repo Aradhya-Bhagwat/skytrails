@@ -44,66 +44,72 @@
   </header>
 
   <main id="main">
-    <article class="doc-container">
-      <h1>Account &amp; Data Deletion</h1>
-      <p class="doc-lede">SkyTrails gives you full control over your account and birding records. You can permanently delete your account immediately inside the iOS, iPadOS, or Android app, or submit a deletion request online below.</p>
-
-      <h2>Option 1: Delete Immediately Inside the App</h2>
-      <div class="doc-callout">
-        <ol>
-          <li>Open the <strong>SkyTrails</strong> app on your iPhone, iPad, or Android device.</li>
-          <li>Go to the <strong>Profile</strong> tab and tap <strong>Settings</strong>.</li>
-          <li>Scroll to the account actions section and tap <strong>Delete Account</strong>.</li>
-          <li>Confirm the deletion prompt. Your account and synced data are purged immediately.</li>
-        </ol>
+    <section class="doc-hero">
+      <div class="shell doc-hero-inner reveal">
+        <p class="eyebrow"><span></span> Data Control</p>
+        <h1>Account <em>Deletion.</em></h1>
+        <p class="doc-lede">Delete your SkyTrails account and synced records immediately inside the app, or request deletion online below.</p>
       </div>
+    </section>
 
-      <h2>Option 2: Request Deletion Online (Without the App)</h2>
-      <p>If you have uninstalled SkyTrails or cannot sign in, submit a deletion request from your registered email address. We will verify account ownership and permanently purge your records within <strong>5 business days</strong>.</p>
-
-      <form class="doc-form" id="deletion-form">
-        <div class="doc-field">
-          <label for="del-email">Registered Account Email</label>
-          <input id="del-email" type="email" required placeholder="you@example.com">
+    <section class="doc-body">
+      <div class="shell doc-wrap">
+        <div class="doc-section reveal">
+          <p class="section-kicker">01 / In-App Deletion</p>
+          <h2>Delete immediately in SkyTrails.</h2>
+          <div class="doc-note">
+            <ol>
+              <li>Open <strong>SkyTrails</strong> on your iPhone, iPad, or Android device.</li>
+              <li>Go to the <strong>Profile</strong> tab and open <strong>Settings</strong>.</li>
+              <li>Tap <strong>Delete Account</strong> and confirm the prompt.</li>
+            </ol>
+          </div>
         </div>
-        <div class="doc-field">
-          <label for="del-platform">Primary Platform</label>
-          <select id="del-platform">
-            <option value="iOS / iPadOS">iOS / iPadOS</option>
-            <option value="Android">Android</option>
-            <option value="Both iOS &amp; Android">Both iOS &amp; Android</option>
-          </select>
-        </div>
-        <div class="doc-field">
-          <label for="del-notes">Additional Notes (Optional)</label>
-          <textarea id="del-notes" placeholder="Optional: mention if you signed in with Apple Hide My Email or Google."></textarea>
-        </div>
-        <div class="doc-actions" style="margin: 4px 0 0;">
-          <button class="button button-primary" type="submit">Prepare Deletion Email &rarr;</button>
-          <a class="button" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Account%20Deletion%20Request">Email skytrails.dev@gmail.com</a>
-        </div>
-      </form>
 
-      <h2>What Data Is Deleted?</h2>
-      <p>When your account deletion is completed (either in-app or via email request), SkyTrails permanently deletes:</p>
-      <ul>
-        <li><strong>Authentication &amp; Profile:</strong> Your Supabase Auth user record, email address, display name, gender selection, and profile photo.</li>
-        <li><strong>Device Sessions:</strong> All active and historical device session records linked to your user ID.</li>
-        <li><strong>Watchlists &amp; Observations:</strong> Your personal watchlists, species sightings, notes, custom rules, and uploaded sighting photos.</li>
-        <li><strong>Identification History:</strong> All saved guided identification sessions and field mark logs.</li>
-        <li><strong>Local Device Data (In-App Deletion):</strong> Local SwiftData / SQLite records and Keychain / Keystore authentication tokens are cleared immediately on the device.</li>
-      </ul>
+        <div class="doc-section reveal">
+          <p class="section-kicker">02 / Web Request</p>
+          <h2>Request deletion without the app.</h2>
+          <p>If you uninstalled SkyTrails or cannot sign in, prepare a deletion request from your registered email. We verify ownership and permanently purge your records within <strong>5 business days</strong>.</p>
 
-      <h2>Partial Data Deletion (Without Deleting Your Account)</h2>
-      <p>If you want to keep your account but remove specific data, open <strong>Profile</strong> &rarr; <strong>Settings</strong> in the app to:</p>
-      <ul>
-        <li>Clear all personal watchlist items</li>
-        <li>Delete all custom watchlists</li>
-        <li>Delete your identification history</li>
-      </ul>
+          <form class="doc-form" id="deletion-form">
+            <div class="doc-field">
+              <label for="del-email">Registered Account Email</label>
+              <input id="del-email" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="doc-field">
+              <label for="del-platform">Primary Platform</label>
+              <select id="del-platform">
+                <option value="iOS / iPadOS">iOS / iPadOS</option>
+                <option value="Android">Android</option>
+                <option value="Both iOS &amp; Android">Both iOS &amp; Android</option>
+              </select>
+            </div>
+            <div class="doc-field">
+              <label for="del-notes">Notes (Optional)</label>
+              <textarea id="del-notes" placeholder="Optional: mention if you signed in with Apple Hide My Email or Google."></textarea>
+            </div>
+            <div class="doc-actions">
+              <button class="button button-primary" type="submit">Prepare Deletion Email &rarr;</button>
+              <a class="button button-ghost" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Account%20Deletion%20Request">Email skytrails.dev@gmail.com</a>
+            </div>
+          </form>
+        </div>
 
-      <p>For questions, see our <a class="doc-link" href="/privacy">Privacy Policy</a> or <a class="doc-link" href="/support">Support Center</a>.</p>
-    </article>
+        <div class="doc-section reveal">
+          <p class="section-kicker">03 / Scope</p>
+          <h2>What is deleted.</h2>
+          <ul>
+            <li><strong>Account &amp; Profile:</strong> Supabase Auth user record, email, display name, gender, and profile photo.</li>
+            <li><strong>Device Sessions:</strong> All active and historical device sessions linked to your account.</li>
+            <li><strong>Watchlists &amp; Sightings:</strong> Personal watchlists, species logs, notes, rules, and uploaded photos.</li>
+            <li><strong>Identification History:</strong> Saved guided identification sessions and field mark logs.</li>
+            <li><strong>Local Data:</strong> On-device SwiftData / SQLite records and Keychain / Keystore tokens (cleared during in-app deletion).</li>
+          </ul>
+          <h3>Partial deletion</h3>
+          <p>To clear only watchlists or identification history without deleting your account, open <strong>Profile</strong> &rarr; <strong>Settings</strong> in the app.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
