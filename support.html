@@ -44,78 +44,85 @@
   </header>
 
   <main id="main">
-    <article class="doc-container">
-      <h1>SkyTrails Support</h1>
-      <p class="doc-lede">Welcome to the SkyTrails Support Center for <strong>iOS, iPadOS, and Android</strong>. Whether you are logging bird sightings in the field, exploring migration forecasts, or managing your account, find answers and direct help below.</p>
+    <section class="doc-hero">
+      <div class="shell doc-hero-inner reveal">
+        <p class="eyebrow"><span></span> Help &amp; Resources</p>
+        <h1>SkyTrails <em>Support.</em></h1>
+        <p class="doc-lede">Answers, troubleshooting, and direct support for SkyTrails on iOS, iPadOS, and Android.</p>
+      </div>
+    </section>
 
-      <div class="doc-grid">
-        <div class="doc-card">
-          <h3>Email Support</h3>
-          <p>Reach our development team directly for bug reports, feedback, or account help.</p>
-          <p><a class="doc-link" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Support">skytrails.dev@gmail.com</a></p>
+    <section class="doc-body">
+      <div class="shell doc-wrap">
+        <div class="doc-section reveal">
+          <div class="doc-grid">
+            <div class="doc-card">
+              <h3>Email Support</h3>
+              <p>Bug reports, sync issues, or general account assistance.</p>
+              <p><a class="doc-link" href="mailto:skytrails.dev@gmail.com?subject=SkyTrails%20Support">skytrails.dev@gmail.com</a></p>
+            </div>
+            <div class="doc-card">
+              <h3>Contact Form</h3>
+              <p>Compose a structured support, beta, or privacy inquiry.</p>
+              <p><a class="doc-link" href="/contact">Open Contact &rarr;</a></p>
+            </div>
+            <div class="doc-card">
+              <h3>Account Deletion</h3>
+              <p>Permanently remove your account and synced cloud data.</p>
+              <p><a class="doc-link" href="/delete-account">Deletion Guide &rarr;</a></p>
+            </div>
+          </div>
         </div>
-        <div class="doc-card">
-          <h3>Contact Form</h3>
-          <p>Prepare a structured support, beta access, or privacy inquiry in seconds.</p>
-          <p><a class="doc-link" href="/contact">Open Contact Page &rarr;</a></p>
+
+        <div class="doc-section reveal">
+          <p class="section-kicker">01 / Reporting Issues</p>
+          <h2>How to reach us.</h2>
+          <p>Our team at MIT World Peace University, Pune monitors <a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a> and typically responds within <strong>2&ndash;3 business days</strong>.</p>
+          <div class="doc-note">
+            <p><strong>Helpful details for bug reports:</strong> Include your platform &amp; OS version (e.g., iOS 18, iPadOS 18, Android 15), device model, app version (in Profile &rarr; Settings), and steps to reproduce.</p>
+          </div>
         </div>
-        <div class="doc-card">
-          <h3>Account Deletion</h3>
-          <p>Learn how to permanently delete your SkyTrails account and synced data.</p>
-          <p><a class="doc-link" href="/delete-account">Account Deletion Guide &rarr;</a></p>
+
+        <div class="doc-section reveal">
+          <p class="section-kicker">02 / Frequently Asked</p>
+          <h2>Common questions.</h2>
+
+          <h3>What platforms does SkyTrails support?</h3>
+          <p>SkyTrails is built tablet-first for iPadOS and Android tablets, and also supports iPhone and Android phones. Signed-in accounts sync seamlessly across your iOS and Android devices.</p>
+
+          <h3>How does offline mode and cloud sync work?</h3>
+          <p>Watchlists, sightings, notes, and identification history are stored locally first (SwiftData on iOS/iPadOS; SQLite on Android). When you are signed in and online, changes sync automatically with your private Supabase cloud account.</p>
+
+          <h3>Can I use SkyTrails without an account?</h3>
+          <p>Yes. Guest Mode lets you browse nearby species, view migration forecasts, run guided identifications, and keep local watchlists. Signing in (email/password, 6-digit email OTP, Google, or Apple) enables cloud backup and shared watchlists.</p>
+
+          <h3>Why didn&rsquo;t I receive my 6-digit verification code?</h3>
+          <p>Check your Spam or Promotions folder, wait 60 seconds before tapping <strong>Resend Code</strong>, and verify your email address for typos. If it still doesn&rsquo;t arrive, email <a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a>.</p>
+
+          <h3>Why can&rsquo;t I see nearby hotspots or my location?</h3>
+          <p>Ensure device Location Services are enabled and SkyTrails is set to <strong>While Using the App</strong> (via System Settings or Profile &rarr; Settings &rarr; <strong>Manage Permissions</strong>). You can also tap the location header to pick a city manually.</p>
+
+          <h3>Why can&rsquo;t I attach a photo to my profile or sighting?</h3>
+          <p>Camera or Photo Library access is required. Open Profile &rarr; Settings &rarr; <strong>Manage Permissions</strong> to grant access in your device settings.</p>
+
+          <h3>How do I switch between Light and Dark mode?</h3>
+          <p>Open <strong>Profile</strong> &rarr; <strong>Settings</strong> &rarr; <strong>Color Mode</strong> and choose System Default, Light, or Dark.</p>
+
+          <h3>How do I delete my account?</h3>
+          <p>Open <strong>Profile</strong> &rarr; <strong>Settings</strong> &rarr; <strong>Delete Account</strong> for immediate deletion, or visit our <a class="doc-link" href="/delete-account">Account Deletion page</a>.</p>
+        </div>
+
+        <div class="doc-section reveal">
+          <p class="section-kicker">03 / Policies</p>
+          <h2>Legal &amp; privacy links.</h2>
+          <ul>
+            <li><a class="doc-link" href="/privacy">Privacy Policy</a> &mdash; How we handle your data</li>
+            <li><a class="doc-link" href="/terms">Terms of Service</a> &mdash; Guidelines for using SkyTrails</li>
+            <li><a class="doc-link" href="/delete-account">Account &amp; Data Deletion</a> &mdash; In-app and online deletion steps</li>
+          </ul>
         </div>
       </div>
-
-      <h2>Contacting Support &amp; Bug Reports</h2>
-      <p>Our student development team at MIT World Peace University, Pune monitors <a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a> and aims to respond within <strong>2&ndash;3 business days</strong> (and within 5 business days for account deletion requests).</p>
-      <div class="doc-callout">
-        <p><strong>What to include when reporting a bug:</strong></p>
-        <ul>
-          <li><strong>Platform &amp; OS Version:</strong> e.g., iOS 18, iPadOS 18, or Android 15</li>
-          <li><strong>Device Model:</strong> e.g., iPad Air, iPhone 15, Pixel 8</li>
-          <li><strong>App Version:</strong> Found in Profile &rarr; Settings</li>
-          <li><strong>Steps to Reproduce:</strong> What you tapped and what happened instead (screenshots help!)</li>
-        </ul>
-      </div>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Q: What platforms does SkyTrails support?</h3>
-      <p>SkyTrails is designed tablet-first for iPadOS and Android tablets, and also supports iPhone and Android phones. You can sync your watchlists and identification history seamlessly across your signed-in iOS and Android devices.</p>
-
-      <h3>Q: How does offline mode and cloud syncing work?</h3>
-      <p>SkyTrails is built offline-first. Your watchlists, sightings, notes, and identification history are stored locally on your device (SwiftData on iOS/iPadOS; SQLite/local storage on Android). When you are signed in and connected to the internet, changes automatically synchronize with your private Supabase cloud account.</p>
-
-      <h3>Q: Can I use SkyTrails without creating an account?</h3>
-      <p>Yes. You can continue in <strong>Guest Mode</strong> to browse nearby species, explore migration forecasts, run guided identifications, and keep local watchlists on your device. Signing in (via email/password, 6-digit email OTP, Google, or Apple) enables cloud backup, multi-device sync, and shared watchlists.</p>
-
-      <h3>Q: Why am I not receiving my 6-digit verification code (OTP)?</h3>
-      <p>Check your Spam or Promotions folder for an email from SkyTrails. Wait 60 seconds before tapping <strong>Resend Code</strong>, and double-check that your email address has no extra spaces or typos. If the issue persists, email <a class="doc-link" href="mailto:skytrails.dev@gmail.com">skytrails.dev@gmail.com</a>.</p>
-
-      <h3>Q: Why can&rsquo;t I see nearby hotspots or my current location?</h3>
-      <p>SkyTrails uses your location to display nearby birds, hotspots, and regional migration activity. Please verify that:</p>
-      <ul>
-        <li>Device Location Services are turned on in your iOS or Android Settings.</li>
-        <li>SkyTrails has Location permission set to <strong>While Using the App</strong> (or you can tap <strong>Manage Permissions</strong> inside Profile &rarr; Settings).</li>
-        <li>Alternatively, you can tap the location header in the app to manually select a city or location without granting GPS access.</li>
-      </ul>
-
-      <h3>Q: Why can&rsquo;t I attach a photo to my profile or bird sighting?</h3>
-      <p>Attaching photos requires Camera or Photo Library permission. Open your device Settings (or Profile &rarr; Settings &rarr; <strong>Manage Permissions</strong>) and allow SkyTrails to access your Camera or Photos.</p>
-
-      <h3>Q: How do I change between Light Mode and Dark Mode?</h3>
-      <p>Open the <strong>Profile</strong> tab &rarr; <strong>Settings</strong> &rarr; <strong>Color Mode</strong> to choose between System Default, Light, or Dark appearance.</p>
-
-      <h3>Q: How do I delete my account or clear my data?</h3>
-      <p>To delete your account immediately, open <strong>Profile</strong> &rarr; <strong>Settings</strong> &rarr; <strong>Delete Account</strong>. You can also clear watchlists or identification history individually in Settings, or request deletion online via our <a class="doc-link" href="/delete-account">Account Deletion page</a>.</p>
-
-      <h2>Legal &amp; Policies</h2>
-      <ul>
-        <li><a class="doc-link" href="/privacy">Privacy Policy</a> &mdash; How we collect, store, and protect your data</li>
-        <li><a class="doc-link" href="/terms">Terms of Service</a> &mdash; Rules and guidelines for using SkyTrails</li>
-        <li><a class="doc-link" href="/delete-account">Account &amp; Data Deletion</a> &mdash; Step-by-step deletion instructions</li>
-      </ul>
-    </article>
+    </section>
   </main>
 
   <footer class="site-footer">
